@@ -1,0 +1,5 @@
+services:
+  musicbot:
+    build: .
+    env_file: .env
+    restart: unless-stopped
